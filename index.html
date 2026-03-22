@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Starfall Loop</title>
+    <meta
+      name="description"
+      id="app-description"
+      content="Playable browser-first space roguelike prototype."
+    />
+    <script type="module" crossorigin src="/AiGame-review/assets/index-DeTWQYzC.js"></script>
+    <link rel="stylesheet" crossorigin href="/AiGame-review/assets/index-vRI6rVQT.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow" id="hero-eyebrow">Founding Build 0.2</p>
+          <h1>Starfall Loop</h1>
+        </div>
+        <div class="hero-side">
+          <p class="hero-copy" id="hero-copy">
+            Launch from the hangar, bank salvage between runs, and make one
+            persistent ship upgrade before you risk the next route.
+          </p>
+          <div
+            class="language-switcher"
+            id="language-switcher"
+            role="group"
+            aria-label="Language"
+          >
+            <button
+              type="button"
+              class="language-button is-active"
+              data-language="en"
+            >
+              EN
+            </button>
+            <button
+              type="button"
+              class="language-button"
+              data-language="ru"
+            >
+              RU
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="stage-card">
+          <div class="stage-head">
+            <div>
+              <span class="label" id="stage-label">Prototype Slice</span>
+              <strong id="stage-title">Hangar Loop + Seeded Route Map + Persistent Upgrades</strong>
+            </div>
+            <div class="status-pill" id="status-pill">Mission staged</div>
+          </div>
+
+          <div class="viewport">
+            <canvas id="game-canvas" aria-label="Starfall Loop playfield"></canvas>
+            <div class="overlay hidden" id="stage-overlay"></div>
+            <div class="touch-hud hidden" id="touch-hud"></div>
+          </div>
+        </section>
+
+        <aside class="telemetry">
+          <section class="panel">
+            <p class="label" id="telemetry-label">Run Telemetry</p>
+            <div class="stats-grid">
+              <div>
+                <span id="score-label">Score</span>
+                <strong id="score-value">0</strong>
+              </div>
+              <div>
+                <span id="wave-label">Nodes Cleared</span>
+                <strong id="wave-value">0 / 3</strong>
+              </div>
+              <div>
+                <span id="hull-label">Hull</span>
+                <strong id="hull-value">5 / 5</strong>
+              </div>
+              <div>
+                <span id="scrap-label">Run / Bank Salvage</span>
+                <strong id="scrap-value">0 run / 0 bank</strong>
+              </div>
+              <div>
+                <span id="time-label">Node Timer</span>
+                <strong id="time-value">--</strong>
+              </div>
+              <div>
+                <span id="threat-label">Node Threat</span>
+                <strong id="threat-value">--</strong>
+              </div>
+              <div>
+                <span id="kills-label">Kills</span>
+                <strong id="kills-value">0</strong>
+              </div>
+              <div>
+                <span id="best-label">Best</span>
+                <strong id="best-value">0</strong>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel">
+            <p class="label" id="status-feed-label">Status Feed</p>
+            <div class="feed-card">
+              <strong id="status-title">Mission staged</strong>
+              <p id="status-body">
+                Three route nodes are staged over sol-edge. Press Enter to
+                launch and pick the opening lane.
+              </p>
+            </div>
+          </section>
+
+          <section class="panel">
+            <p class="label" id="route-map-label">Route Map</p>
+            <div class="route-map" id="route-map"></div>
+          </section>
+
+          <section class="panel">
+            <p class="label" id="run-feed-label">Run Feed</p>
+            <div class="event-log" id="event-log"></div>
+          </section>
+
+          <section class="panel">
+            <p class="label" id="flight-deck-label">Flight Deck</p>
+            <ul class="controls-list" id="controls-list"></ul>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+  </body>
+</html>
